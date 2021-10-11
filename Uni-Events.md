@@ -4,3 +4,6 @@ Are you a University and want your students to see all your events in one place?
 
 ## [Feature List](https://github.com/NJSim/authenticate-me/wiki/Uni-Events/wiki/MVP-Feature_List)
 List of features for the MVP
+
+## [Database Schema]
+Schema of the PostgresQL database
