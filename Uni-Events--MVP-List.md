@@ -19,6 +19,6 @@
 
 * Anyone can search for events using the search bar.
 
-Bonus: Allow University Admin login to post Events
-Bonus: AWS Upload- Event images
-Bonus: Google Maps Integration
+## Bonus: Allow University Admin login to post Events
+## Bonus: AWS Upload- Event images
+## Bonus: Google Maps Integration
